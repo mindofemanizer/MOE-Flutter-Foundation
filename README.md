@@ -9,7 +9,7 @@ dependencies:
   moe_flutter_foundation:
     git:
       url: https://github.com/mindofemanizer/MOE-Flutter-Foundation.git
-      ref: master
+      ref: main
 ```
 
 ## Usage

@@ -1,6 +1,6 @@
 # MOE-Flutter-Foundation
 
-Foundation meta-package for MOE Flutter ecosystem — bundles Core + Settings + Profiles + Auth in one import.
+Foundation meta-package for MOE Flutter ecosystem â€” bundles Core + Settings + Profiles + Auth in one import.
 
 ## Installation
 
@@ -9,7 +9,7 @@ dependencies:
   moe_flutter_foundation:
     git:
       url: https://github.com/mindofemanizer/MOE-Flutter-Foundation.git
-      ref: master
+      ref: v1.0.0
 ```
 
 ## Usage

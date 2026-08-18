@@ -19,19 +19,19 @@ dependencies:
   moe_flutter_core:
     git:
       url: https://github.com/mindofemanizer/MOE-Flutter-Core.git
-      ref: main
+      ref: master
   moe_flutter_auth:
     git:
       url: https://github.com/mindofemanizer/MOE-Flutter-Auth.git
-      ref: main
+      ref: master
   moe_flutter_profiles:
     git:
       url: https://github.com/mindofemanizer/MOE-Flutter-Profiles.git
-      ref: main
+      ref: master
   moe_flutter_settings:
     git:
       url: https://github.com/mindofemanizer/MOE-Flutter-Settings.git
-      ref: main
+      ref: master
 
 dev_dependencies:
   flutter_test:
